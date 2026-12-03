@@ -3,6 +3,14 @@
     <channel>
         <title>MacLeo Cameo BetterDriver</title>
         <item>
+            <title>0.2.5</title>
+            <pubDate>Thu, 03 Dec 2026 10:16:47 +0100</pubDate>
+            <sparkle:version>0.2.5</sparkle:version>
+            <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Leololololo/betterdriver-releases/releases/download/v0.2.5/MacLeo-Cameo-BetterDriver-0.2.5.zip" length="4655105" type="application/octet-stream" sparkle:edSignature="5ewoayuIcf0PP+RHtGFGOUUxDrxWFd3CjtMEIMHhDBnk1Yui6dZWPIzmKO+HzqMCJcnw+zP16MQfy/+bgWG0Dw=="/>
+        </item>
+        <item>
             <title>0.2.4</title>
             <pubDate>Mon, 23 Nov 2026 10:28:27 +0100</pubDate>
             <sparkle:version>0.2.4</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/Leololololo/betterdriver-releases/releases/download/v0.2.3/MacLeo-Cameo-BetterDriver-0.2.3.zip" length="4664541" type="application/octet-stream" sparkle:edSignature="JpPT53GHfFQvUKf/14vHW4grH2V5TK3/h7GrX42ygEAIKkcA5j/1kFQ1s22nCSkRGly7XOZuCFDzza5S1LntDA=="/>
-        </item>
-        <item>
-            <title>0.2.2</title>
-            <pubDate>Thu, 19 Nov 2026 14:41:29 +0100</pubDate>
-            <sparkle:version>0.2.2</sparkle:version>
-            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Leololololo/betterdriver-releases/releases/download/v0.2.2/MacLeo-Cameo-BetterDriver-0.2.2.zip" length="4635000" type="application/octet-stream" sparkle:edSignature="MjeFzmQmMi+zPbn0NqwJPRHlHD1LY8bEKzB4PT76mmW142uozjtKuNsZaw+2/s90Yyz8M+QsV77Mtraxg6qdAg=="/>
         </item>
     </channel>
 </rss>
